@@ -87,8 +87,8 @@ export function initChatbot() {
     downloadCvChatBtn?.addEventListener('click', () => {
         closeChat();
         const link = document.createElement('a');
-        link.href = './assets/cv/Matias_Carabajal_SoftwareDev.pdf';
-        link.download = 'Matias_Carabajal_SoftwareDev.pdf';
+        link.href = './assets/cv/Matias_Carabajal_Dev.pdf';
+        link.download = 'Matias_Carabajal_Dev.pdf';
         document.body.appendChild(link);
         link.click();
         document.body.removeChild(link);
